@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Uma paródia sobre Xico e a República da Gambiarra, onde toda solução temporária vira tradição.">
+  <meta name="theme-color" content="#1c211b">
+  <title>República da Gambiarra</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #1c211b;
+      --ink: #f5eedc;
+      --muted: #d2ccb7;
+      --amber: #ffd058;
+      --line: #64644f;
+      font-family: system-ui, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    a { color: inherit; }
+    a:focus-visible { outline: 2px solid var(--amber); outline-offset: 5px; }
+    .wrap { width: min(71rem, calc(100% - 3rem)); margin-inline: auto; }
+    header { border-bottom: 1px solid var(--line); }
+    header .wrap { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-block: 1.2rem; }
+    .brand, .kicker, .tag { font: 700 .875rem/1.4 ui-monospace, Consolas, monospace; letter-spacing: .085em; text-transform: uppercase; }
+    .brand { margin: 0; }
+    .brand::before { content: '✦'; color: var(--amber); margin-right: .65em; }
+    .tag { color: var(--amber); }
+    .hero { position: relative; overflow: hidden; border-bottom: 1px solid var(--line); }
+    .hero .wrap { display: grid; grid-template-columns: 1.15fr 1fr; align-items: center; gap: 2rem; padding-block: clamp(3rem, 8vw, 7.2rem); }
+    .kicker { color: var(--amber); margin: 0 0 1.25rem; }
+    h1, h2, h3 { font-family: Georgia, serif; }
+    h1 { font-size: clamp(3.2rem, 8.5vw, 8rem); line-height: .91; letter-spacing: -.075em; margin: 0; }
+    h1 em { color: var(--amber); font-weight: inherit; }
+    .lede { font-size: clamp(1.1rem, 2vw, 1.35rem); color: var(--muted); line-height: 1.55; max-width: 32rem; margin: 1.75rem 0; }
+    .button { display: inline-block; background: var(--amber); color: #211c10; padding: .88rem 1.15rem; font-weight: 800; text-decoration: none; border: 1px solid var(--amber); }
+    .button:hover { background: var(--ink); border-color: var(--ink); }
+    .art { min-width: 0; display: grid; place-items: center; aspect-ratio: 1; background: radial-gradient(closest-side, #595033, transparent), repeating-linear-gradient(135deg, transparent 0 16px, #d7c07e16 17px 18px); border: 1px solid var(--line); }
+    .seal { border: .3rem double #30260f; outline: .35rem solid var(--amber); outline-offset: .4rem; border-radius: 50%; background: var(--amber); color: #30260f; display: grid; align-content: center; justify-items: center; text-align: center; width: 68%; aspect-ratio: 1; box-shadow: 0 1.1rem 2.8rem #0008; transform: rotate(-9deg); padding: .5rem; }
+    .seal span { font: 800 clamp(.65rem, 1.3vw, 1rem)/1.2 ui-monospace, Consolas, monospace; letter-spacing: .08em; text-transform: uppercase; }
+    .seal strong { font: 700 clamp(2.3rem, 6vw, 5.7rem)/1.12 Georgia, serif; letter-spacing: -.08em; }
+    .seal i { font-style: normal; font-size: clamp(1rem, 3vw, 2rem); line-height: 1.2; }
+    .quote { padding-block: clamp(2.5rem, 6vw, 4.5rem); display: grid; grid-template-columns: minmax(10rem, 1fr) 2fr; align-items: baseline; gap: 1rem 2rem; }
+    .quote p { margin: 0; }
+    blockquote { font: italic clamp(1.8rem, 4.5vw, 3.7rem)/1.12 Georgia, serif; letter-spacing: -.035em; margin: 0; }
+    .decrees { background: #272c23; border-block: 1px solid var(--line); padding-block: clamp(2.5rem, 7vw, 5rem); }
+    h2 { margin: 0 0 1.5rem; font-size: clamp(2.3rem, 6vw, 4.2rem); letter-spacing: -.055em; }
+    .rules { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+    article { border: 1px solid var(--line); border-top: 3px solid var(--amber); padding: 1.3rem; background: var(--bg); }
+    h3 { margin: 0 0 .6rem; font-size: 1.45rem; }
+    article p, footer p { margin: 0; color: var(--muted); line-height: 1.55; }
+    footer { padding-block: 1.8rem; }
+    @media (max-width: 46rem) {
+      .hero .wrap, .quote { grid-template-columns: 1fr; }
+      .art { width: min(100%, 25rem); }
+      .seal strong { font-size: clamp(2.5rem, 12vw, 5rem); }
+      .seal span { font-size: .75rem; }
+      .rules { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 24rem) { .wrap { width: calc(100% - 2rem); } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <p class="brand">República da Gambiarra</p>
+      <span class="tag">Paródia</span>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="titulo">
+      <div class="wrap">
+        <div>
+          <p class="kicker">Diário oficial da zoeira</p>
+          <h1 id="titulo">Xico, o <em>ditador</em> da gambiarra.</h1>
+          <p class="lede">No governo fictício do Xico, toda solução temporária ganha mandato vitalício.</p>
+          <a class="button" href="#decretos">Ler os decretos</a>
+        </div>
+        <div class="art" aria-hidden="true">
+          <div class="seal">
+            <span>República da</span>
+            <strong>XICO</strong>
+            <span>Gambiarra</span>
+            <i>✦</i>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="wrap quote">
+      <p class="kicker">Lema da República</p>
+      <blockquote>Xico não trabalha na Gambiarra. Ele só faz a gambiarra.</blockquote>
+    </div>
+    <section class="decrees" id="decretos" aria-labelledby="decretos-titulo">
+      <div class="wrap">
+        <h2 id="decretos-titulo">Decretos do Xico</h2>
+        <div class="rules">
+          <article><h3>Fita isolante é patrimônio</h3><p>Se duas voltas resolverem, a terceira é cerimônia oficial.</p></article>
+          <article><h3>Funcionou? Ninguém mexe.</h3><p>Até segunda ordem, o botão misterioso fica exatamente onde está.</p></article>
+          <article><h3>O provisório fica</h3><p>Todo remendo dura até amanhã. Amanhã o decreto é renovado.</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><p>Paródia fictícia e não oficial.</p></footer>
+</body>
+</html>
